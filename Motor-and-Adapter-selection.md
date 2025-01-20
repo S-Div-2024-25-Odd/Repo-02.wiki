@@ -1,4 +1,4 @@
-#7.1 MOTOR SIZING CALCULATIONS
+## 7.1 MOTOR SIZING CALCULATIONS
 
 Mass of the Train = 0.338 Kg
 g = 10 N
@@ -32,7 +32,7 @@ T = 0.01 Nm
 
 Therefore, we used Sg90 Servo motor
 
-#7.2 ADAPTER CALCULATIONS:
+## 7.2 ADAPTER CALCULATIONS:
 POWER VALUE = 12v * (1A + 1A) = 24 W
 
 Therefore, we need 24 W to run DC motor and servo motor. so, we used 12v-2A adapter.
