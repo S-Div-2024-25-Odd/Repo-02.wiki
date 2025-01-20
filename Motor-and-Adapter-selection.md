@@ -1,4 +1,5 @@
 #7.1 MOTOR SIZING CALCULATIONS
+
 Mass of the Train = 0.338 Kg
 g = 10 N
 μ = Co-efficient of friction of acrylic sheet = 0.5
