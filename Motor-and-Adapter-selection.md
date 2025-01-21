@@ -63,9 +63,13 @@ Therefore, we used Sg90 Servo motor
 
 ## 7.2 ADAPTER CALCULATIONS:
 DC motor
+
 POWER VALUE = 2 * pi * (N*T/60)
+
 = 2*pi*(1000*0.114/60)
+
 = 11.93 W
+
 
 Therefore, we need 11.93 W of power. So, we used 12V - 2A adapter. 
 We used 1A more because servo motor and DC motor both are connected with this adapter.
