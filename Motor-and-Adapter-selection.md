@@ -33,6 +33,8 @@ T = 0.114534525 kg cm
 
 Therefore, the torque is 0.114534525 kg cm, so we used 1000 RPM motor.
 
+***
+
 
 Servo calculation
 
