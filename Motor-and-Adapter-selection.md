@@ -33,7 +33,6 @@ T = 4.581381/40
 
 T = 0.114534525 kg cm
 
-
 Therefore, the torque is 0.114534525 kg cm, so we used 1000 RPM motor.
 
 Servo calculation
@@ -57,8 +56,6 @@ T = 0.01
 T = 0.01 Nm
 
 Therefore, we used Sg90 Servo motor
-
-
 
 ## 7.2 ADAPTER CALCULATIONS:
 POWER VALUE = 2 * pi * (N*T/60)
