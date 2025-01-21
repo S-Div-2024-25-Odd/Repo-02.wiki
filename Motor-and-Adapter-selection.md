@@ -36,7 +36,9 @@ Therefore, the torque is 0.114534525 kg cm, so we used 1000 RPM motor.
 
 Servo calculation
 
-Mass of the pantograph = 0.02 kg g = 10 N 
+Mass of the pantograph = 0.02 kg 
+
+g = 10 N 
 
 μ = Co-efficient of friction of acrylic sheet = 0.5
 
