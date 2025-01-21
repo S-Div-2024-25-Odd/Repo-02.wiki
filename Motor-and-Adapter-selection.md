@@ -1,19 +1,26 @@
 ## 7.1 MOTOR SIZING CALCULATIONS
 
-Mass of the Train = 0.338 Kg
+Mass of the Train = 0.832 Kg
 g = 10 N
-μ = Co-efficient of friction of acrylic sheet = 0.5
+μ = Co-efficient of friction of acrylic sheet on rubber= 0.9
+μ = Co-efficient of friction of gears = 1.8
 
 Force, F = mgμ
-F = 0.338 * 10 * 0.5
-F = 1.69 N
+F = 0.832 * 10 * 0.9 
+F = 7.488 N
+F = 0.7635635 kg cm
 
-Torque, T = F * r
-T = 1.69 * 1
-T = 1.69
-T = 1.69
+Torque, T0 = F * r
+T0 = 0.7635635 * 2 cm
+T0 = 1.527127
+T0 = 1.527127
 
-Therefore, the torque is 0.169 so we used 1000 RPM motor.
+Gear ratio we took = 1:50
+Therefore, T = T0*gear ratio
+T = 1.527127*1/50
+T = 0.021379778 kg cm
+
+Therefore, the torque is 0.021 kg cm so we used 1000 RPM motor.
 
 Servo calculation
 
@@ -33,6 +40,6 @@ T = 0.01 Nm
 Therefore, we used Sg90 Servo motor
 
 ## 7.2 ADAPTER CALCULATIONS:
-POWER VALUE = 12v * (1A + 1A) = 24 W
+POWER VALUE = 2 * pi * (N*T/60)
 
 Therefore, we need 24 W to run DC motor and servo motor. so, we used 12v-2A adapter.
