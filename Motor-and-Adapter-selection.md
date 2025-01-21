@@ -25,7 +25,7 @@ T0 = 4.581381 kg cm
 
 Gear ratio we took = 1:40 Therefore,
 
-T = T0gear ratio 
+T = T0*gear ratio 
 
 T = 4.581381/40 
 
@@ -48,13 +48,15 @@ F = 0.02 * 10 * 0.5
 
 F = 0.1 N
 
+F = 0.0101971621 kg
+
 Torque, T = F * r 
 
-T = 0.1 * 0.1 m 
+T = 0.0101971621 * 1 cm
 
-T = 0.01 
+T = 0.0101971621
 
-T = 0.01 Nm
+T = 0.0101971621 N cm
 
 Therefore, we used Sg90 Servo motor
 
@@ -64,3 +66,6 @@ Therefore, we used Sg90 Servo motor
 POWER VALUE = 2 * pi * (N*T/60)
 
 Therefore, we need 24 W to run DC motor and servo motor. so, we used 12v-2A adapter.
+***
+
+***
