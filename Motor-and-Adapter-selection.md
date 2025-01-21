@@ -9,9 +9,9 @@ F = 0.338 * 10 * 0.5
 F = 1.69 N
 
 Torque, T = F * r
-T = 1.69 * 0.1
-T = 0.169
-T = 0.169
+T = 1.69 * 1
+T = 1.69
+T = 1.69
 
 Therefore, the torque is 0.169 so we used 1000 RPM motor.
 
