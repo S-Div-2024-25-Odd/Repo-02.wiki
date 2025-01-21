@@ -54,11 +54,9 @@ F = 0.0101971621 kg
 
 Torque, T = F * r 
 
-T = 0.0101971621 * 1 cm
+T = 0.0101971621 kg * 1 cm
 
-T = 0.0101971621
-
-T = 0.0101971621 N cm
+T = 0.0101971621 kg cm
 
 Therefore, we used Sg90 Servo motor
 
