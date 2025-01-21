@@ -34,7 +34,7 @@ T = 4.581381/40
 T = 0.114534525 kg cm
 
 
-Therefore, the torque is 0.021 kg cm, so we used 1000 RPM motor.
+Therefore, the torque is 0.114534525 kg cm, so we used 1000 RPM motor.
 
 Servo calculation
 
