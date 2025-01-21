@@ -1,6 +1,6 @@
 ## 7.1 MOTOR SIZING CALCULATIONS
 
-Mass of the Train = 0.832 Kg 
+Mass of the Train = 0.832 Kg
 g = 10 N
 μ = Co-efficient of friction of acrylic sheet on rubber= 0.9
 μ = Co-efficient of friction of gears = 1.8
@@ -9,8 +9,7 @@ Force, F = mgμ
 F = 0.832 * 10 * (0.9+1.8)
 F = 22.464 N 
 F = 2.2906905 kg cm
-Torque, 
-T0 = F * r
+Torque, T0 = F * r
 T0 = 2.2906905 * 2 cm 
 T0 = 4.581381 kg cm
 
